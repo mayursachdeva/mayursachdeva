@@ -73,7 +73,7 @@ Essay. Why a buyer reads inconsistency as risk, and why improving your best mate
 
 </div>
 
-Most of my repositories hold client work, so they are private.
+The repositories that hold client work are private.
 
 ---
 
